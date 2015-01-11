@@ -1,1 +1,3 @@
-Welcome to the facebooksteamachievements wiki!
+- [Help]
+- [AutoUpdate]
+- [Develop]
