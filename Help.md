@@ -3,21 +3,21 @@ You need to first configure your Steam Community profile Custom URL at https://s
 
 Make a note of your Custom URL suffix:
 
-![](http://www.fbsteamachievements.com/fbsa/canvas/content/images/profilecustomurl.png)
+![](https://fbsteamachievements.azurewebsites.net/content/images/profilecustomurl.png)
 
 Note: If you change your Steam Community Custom URL, you'll need to also update it in the Steam Achievements application.
 
 # Configure Steam Achievements
 On the Settings page, complete your Custom URL and hit Save.
 
-![](http://www.fbsteamachievements.com/fbsa/canvas/content/images/appcustomurl.png)
+![](https://fbsteamachievements.azurewebsites.net/content/images/appcustomurl.png)
 
 To have your achievements published automatically, check the Auto Update box and hit Save. This will publish any new achievements you have earned a few times a day.
 
 # Publish Your Achievements
 Publish your achievements on the Publish page. Select up to five achievements and click Publish Selected. The post on your wall will look like this:
 
-![](http://www.fbsteamachievements.com/fbsa/canvas/content/images/achievements.png)
+![](https://fbsteamachievements.azurewebsites.net/content/images/achievements.png)
 
 Note that only achievements earned within the past two weeks will be displayed on the publish page. You may also see older achievements from games that you've played recently if the unlocked date wasn't recorded. See the [auto update page](AutoUpdate) for more information.
 
