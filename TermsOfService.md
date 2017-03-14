@@ -1,4 +1,4 @@
-#Terms of Service
+# Terms of Service
 
 <p>By using and accessing this website, https://apps.facebook.com/steamachievementsx (collectively referred to as the "Site" or "Steam Achievements for Facebook" in these Terms of Service), you ("you", "user" or, "end user") agree to these Terms of Service (collectively, the "Terms of Service" or "Agreement").</p>
 
