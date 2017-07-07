@@ -56,7 +56,7 @@ Please [verify your settings](Help#configure-steam-achievements) and try again. 
 Visit the following link to remove all of your information from the app: https://apps.facebook.com/steamachievementsx/Deauthorize
 
 ## Where can I offer suggestions?
-If you have an idea on how to improve Steam Achievements for Facebook, please suggest it on the [feedback forum](http://fbsteamachievements.uservoice.com).
+If you have an idea on how to improve Steam Achievements for Facebook, please add it to the [issue log](https://github.com/jrummell/facebooksteamachievements/issues).
 
 ## Additional Questions
-If you have a question that is not answered here, you can leave a comment on the [feedback forum](http://fbsteamachievements.uservoice.com). You can also post on the [application profile page](http://www.facebook.com/SteamAchievements), but we don't get notified when you do, so you may not get a response.
+If you have a question that is not answered here, you can create an issue in the [issue log](https://github.com/jrummell/facebooksteamachievements/issues).
