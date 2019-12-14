@@ -4,11 +4,11 @@
 
 This is a privacy policy for Steam Achievements. Our homepage on the Web is located at https://github.com/jrummell/facebooksteamachievements. The full text of our privacy policy is available on the Web at [[PrivacyPolicy]].
 
-##Data Collection
+## Data Collection
 
 P3P policies declare the data they collect in groups (also referred to as "statements"). This policy contains 3 data groups. The data practices of each group will be explained separately.
 
-###Group "Basic information"
+### Group "Basic information"
 We collect the following information:
 
   * Click-stream data
@@ -28,7 +28,7 @@ The following explanation is provided for why this data is collected:
 
 Data collected from all Web users: access logs, and search strings (if entered).
 
-###Group "Cookies"
+### Group "Cookies"
 We collect the following information:
 
 HTTP cookies
@@ -42,7 +42,7 @@ The following explanation is provided for why this data is collected:
 
 Cookies are used to track visitors to our site, so we can better understand what portions of our site best serve you.
 
-###Group "User Information"
+### Group "User Information"
 We collect the following information:
 
   * Nickname
@@ -55,7 +55,7 @@ This data will be used for the following purposes:
 
 This data will be used by ourselves and our agents.
 
-###Cookies
+### Cookies
 Cookies are a technology which can be used to provide you with tailored information from a Web site. A cookie is an element of data that a Web site can send to your browser, which may then store it on your system. You can set your browser to notify you when you receive a cookie, giving you the chance to decide whether to accept it.
 
 Our site makes use of cookies. Cookies are used for the following purposes:
