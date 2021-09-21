@@ -53,7 +53,7 @@ If you have a long list of unpublished achievements, you may have to scroll down
 Please [verify your settings](Help#configure-steam-achievements) and try again. If you only see this occasionally, its likely because you are trying to update your achievements when the Steam Community is unavailable.
 
 ## How do I remove all information the app collected about my steam profile and Facebook account?
-Visit the following link to remove all of your information from the app: https://apps.facebook.com/steamachievementsx/Deauthorize
+Login at https://fbsteamachievements.azurewebsites.net/ and remove your Steam Community Custom URL from the Settings page.
 
 ## Where can I offer suggestions?
 If you have an idea on how to improve Steam Achievements for Facebook, please add it to the [issue log](https://github.com/jrummell/facebooksteamachievements/issues).
